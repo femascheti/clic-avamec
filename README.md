@@ -60,7 +60,7 @@ Tudo fica em `localStorage`, com o prefixo `clic-avamec:`: `vistas` (códigos da
 
 ## Publicação
 
-O código do site é publicado a partir desta pasta no repositório privado `femascheti/clic-avamec`, branch `main`. A Vercel usa `npm run build`, com saída em `dist/` e sem framework (`vercel.json`); `dist/`, `.vercel/` e `node_modules/` ficam fora do git (`.gitignore`). `vercel.json` também define `X-Content-Type-Options`, `Referrer-Policy` e cache de uma hora para `/assets/`.
+O código do site é publicado a partir desta pasta no repositório público `femascheti/clic-avamec`, branch `main`. A Vercel usa `npm run build`, com saída em `dist/` e sem framework (`vercel.json`); `dist/`, `.vercel/` e `node_modules/` ficam fora do git (`.gitignore`). `vercel.json` também define `X-Content-Type-Options`, `Referrer-Policy` e cache de uma hora para `/assets/`.
 
 Para desfazer uma versão, restaure o commit desejado na branch `main` e publique de novo. O histórico de deploys da Vercel também permite promover uma publicação anterior.
 
@@ -69,3 +69,11 @@ Para desfazer uma versão, restaure o commit desejado na branch `main` e publiqu
 Referência visual: https://www.figma.com/design/AM7X96pTWPps7viQql0LmP/CLIC-AVAMEC?node-id=5-5.
 
 As fotografias seguem `rsc/referencias.md`, fornecido pela autora. A página `/creditos/` reúne autoria, fontes, licenças e a indicação de conversão para WebP. A Rubik acompanha sua licença OFL em `public/assets/LICENCA.txt`; os ícones adaptados têm aviso em `public/assets/composicao/LICENCAS-ICONES.txt`. Os links externos do curso apontam para `clic.tltlab.org`, `tltlab.org` e `www.tc.columbia.edu`, além das fontes das fotos (Unsplash, Wikimedia Commons, Creative Commons) e do vídeo citado em M2-11. Todos abrem em nova aba, com `rel="noopener noreferrer"`.
+
+## Licenças
+
+- **Código** (`build.mjs`, `server.mjs`, `public/*.js` e `public/*.css`): MIT, em `LICENSE`.
+- **Texto e material didático**: CC BY 4.0, em `LICENSE-CONTEUDO.md`.
+- **Fotografias, fonte, ícones e marcas**: não entram nessas duas licenças e mantêm a de origem. Detalhes em `LICENSE-CONTEUDO.md` e na página `/creditos/`.
+
+O titular dos direitos e a escolha das licenças ainda dependem de confirmação do TLTL.
