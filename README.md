@@ -76,4 +76,4 @@ As fotografias seguem `rsc/referencias.md`, fornecido pela autora. A página `/c
 - **Texto e material didático**: CC BY 4.0, em `LICENSE-CONTEUDO.md`.
 - **Fotografias, fonte, ícones e marcas**: não entram nessas duas licenças e mantêm a de origem. Detalhes em `LICENSE-CONTEUDO.md` e na página `/creditos/`.
 
-O titular dos direitos e a escolha das licenças ainda dependem de confirmação do TLTL.
+A escolha das licenças ainda depende de confirmação do TLTL.

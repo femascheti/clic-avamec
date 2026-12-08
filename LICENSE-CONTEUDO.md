@@ -9,7 +9,7 @@ O texto do curso (`content/curso.json`) e os materiais didáticos originais da e
 
 Em resumo, é permitido copiar, redistribuir e adaptar o conteúdo, inclusive para fins comerciais, desde que haja atribuição adequada, link para a licença e indicação das alterações feitas.
 
-Atribuição sugerida: "Curso CLIC, AVAMEC. [TITULAR A CONFIRMAR: equipe do CLIC / TLTL], 2026. Licença CC BY 4.0."
+Atribuição sugerida: "Curso CLIC, AVAMEC. Transformative Learning Technologies Lab (TLTL), Teachers College, Columbia University, 2026. Licença CC BY 4.0."
 
 ## O que fica de fora
 
